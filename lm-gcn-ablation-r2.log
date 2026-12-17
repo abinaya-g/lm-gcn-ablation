@@ -1,0 +1,34 @@
+[{"stream_name":"stdout","time":202.980772745,"data":"100 {'seed': 100, 'flows': 7308, 'mal': 135, 'test_mal_edges': 180} {'MLP edge-only': 0.697, 'MLP host+LM': 0.821, 'MLP host, no LM': 0.802, 'GCN host+LM': 0.736, 'GCN host, no LM': 0.637, 'GCN + residual self path': 0.813, 'MLP + neighbour mean': 0.845, 'GCN + residual, no LM': 0.805} 190s\n"}
+,{"stream_name":"stdout","time":408.519986628,"data":"101 {'seed': 101, 'flows': 7260, 'mal': 135, 'test_mal_edges': 90} {'MLP edge-only': 0.609, 'MLP host+LM': 0.67, 'MLP host, no LM': 0.632, 'GCN host+LM': 0.611, 'GCN host, no LM': 0.659, 'GCN + residual self path': 0.697, 'MLP + neighbour mean': 0.685, 'GCN + residual, no LM': 0.793} 395s\n"}
+,{"stream_name":"stdout","time":589.835682919,"data":"102 {'seed': 102, 'flows': 7230, 'mal': 135, 'test_mal_edges': 144} {'MLP edge-only': 0.591, 'MLP host+LM': 0.737, 'MLP host, no LM': 0.76, 'GCN host+LM': 0.742, 'GCN host, no LM': 0.7, 'GCN + residual self path': 0.772, 'MLP + neighbour mean': 0.693, 'GCN + residual, no LM': 0.825} 577s\n"}
+,{"stream_name":"stdout","time":774.731269946,"data":"103 {'seed': 103, 'flows': 7236, 'mal': 135, 'test_mal_edges': 68} {'MLP edge-only': 0.162, 'MLP host+LM': 0.649, 'MLP host, no LM': 0.523, 'GCN host+LM': 0.528, 'GCN host, no LM': 0.454, 'GCN + residual self path': 0.75, 'MLP + neighbour mean': 0.671, 'GCN + residual, no LM': 0.52} 762s\n"}
+,{"stream_name":"stdout","time":964.433468864,"data":"104 {'seed': 104, 'flows': 7370, 'mal': 135, 'test_mal_edges': 185} {'MLP edge-only': 0.672, 'MLP host+LM': 0.762, 'MLP host, no LM': 0.801, 'GCN host+LM': 0.817, 'GCN host, no LM': 0.741, 'GCN + residual self path': 0.772, 'MLP + neighbour mean': 0.815, 'GCN + residual, no LM': 0.798} 951s\n"}
+,{"stream_name":"stdout","time":1133.542075597,"data":"105 {'seed': 105, 'flows': 7354, 'mal': 135, 'test_mal_edges': 71} {'MLP edge-only': 0.438, 'MLP host+LM': 0.744, 'MLP host, no LM': 0.737, 'GCN host+LM': 0.533, 'GCN host, no LM': 0.63, 'GCN + residual self path': 0.667, 'MLP + neighbour mean': 0.696, 'GCN + residual, no LM': 0.756} 1120s\n"}
+,{"stream_name":"stdout","time":1270.125103193,"data":"106 {'seed': 106, 'flows': 7387, 'mal': 135, 'test_mal_edges': 145} {'MLP edge-only': 0.618, 'MLP host+LM': 0.8, 'MLP host, no LM': 0.614, 'GCN host+LM': 0.642, 'GCN host, no LM': 0.669, 'GCN + residual self path': 0.807, 'MLP + neighbour mean': 0.84, 'GCN + residual, no LM': 0.701} 1257s\n"}
+,{"stream_name":"stdout","time":1474.959555192,"data":"107 {'seed': 107, 'flows': 7327, 'mal': 135, 'test_mal_edges': 168} {'MLP edge-only': 0.642, 'MLP host+LM': 0.694, 'MLP host, no LM': 0.676, 'GCN host+LM': 0.665, 'GCN host, no LM': 0.536, 'GCN + residual self path': 0.698, 'MLP + neighbour mean': 0.726, 'GCN + residual, no LM': 0.663} 1462s\n"}
+,{"stream_name":"stdout","time":1652.988468101,"data":"108 {'seed': 108, 'flows': 7377, 'mal': 135, 'test_mal_edges': 114} {'MLP edge-only': 0.465, 'MLP host+LM': 0.834, 'MLP host, no LM': 0.787, 'GCN host+LM': 0.677, 'GCN host, no LM': 0.769, 'GCN + residual self path': 0.722, 'MLP + neighbour mean': 0.701, 'GCN + residual, no LM': 0.856} 1640s\n"}
+,{"stream_name":"stdout","time":1826.796158754,"data":"109 {'seed': 109, 'flows': 7327, 'mal': 135, 'test_mal_edges': 300} {'MLP edge-only': 0.4, 'MLP host+LM': 0.774, 'MLP host, no LM': 0.78, 'GCN host+LM': 0.679, 'GCN host, no LM': 0.588, 'GCN + residual self path': 0.753, 'MLP + neighbour mean': 0.755, 'GCN + residual, no LM': 0.753} 1814s\n"}
+,{"stream_name":"stdout","time":1826.81859885,"data":"MLP edge-only                F1 0.529±0.164 P 0.714 R 0.487 PR-AUC 0.603\n"}
+,{"stream_name":"stdout","time":1826.818698583,"data":"MLP host+LM                  F1 0.748±0.063 P 0.765 R 0.748 PR-AUC 0.819\n"}
+,{"stream_name":"stdout","time":1826.818703254,"data":"MLP host, no LM              F1 0.711±0.096 P 0.782 R 0.667 PR-AUC 0.796\n"}
+,{"stream_name":"stdout","time":1826.818706635,"data":"GCN host+LM                  F1 0.663±0.091 P 0.686 R 0.670 PR-AUC 0.725\n"}
+,{"stream_name":"stdout","time":1826.818723473,"data":"GCN host, no LM              F1 0.638±0.094 P 0.666 R 0.638 PR-AUC 0.715\n"}
+,{"stream_name":"stdout","time":1826.818727542,"data":"GCN + residual self path     F1 0.745±0.049 P 0.737 R 0.764 PR-AUC 0.830\n"}
+,{"stream_name":"stdout","time":1826.818731318,"data":"MLP + neighbour mean         F1 0.743±0.067 P 0.783 R 0.718 PR-AUC 0.821\n"}
+,{"stream_name":"stdout","time":1826.818734906,"data":"GCN + residual, no LM        F1 0.747±0.098 P 0.824 R 0.698 PR-AUC 0.813\n"}
+,{"stream_name":"stdout","time":1826.818738846,"data":"MLP host+LM - MLP edge-only: dF1 +0.219 wins 10/10 p 0.002\n"}
+,{"stream_name":"stdout","time":1826.818742506,"data":"GCN host+LM - MLP host+LM: dF1 -0.085 wins 2/10 p 0.014\n"}
+,{"stream_name":"stdout","time":1826.818746035,"data":"MLP host+LM - MLP host, no LM: dF1 +0.037 wins 7/10 p 0.160\n"}
+,{"stream_name":"stdout","time":1826.81874964,"data":"GCN host+LM - GCN host, no LM: dF1 +0.025 wins 6/10 p 0.432\n"}
+,{"stream_name":"stdout","time":1826.81875339,"data":"GCN host+LM - GCN + residual self path: dF1 -0.082 wins 1/10 p 0.010\n"}
+,{"stream_name":"stdout","time":1826.818756813,"data":"MLP + neighbour mean - MLP host+LM: dF1 -0.006 wins 6/10 p 1.000\n"}
+,{"stream_name":"stdout","time":1826.818761226,"data":"GCN + residual self path - MLP host+LM: dF1 -0.003 wins 6/10 p 0.922\n"}
+,{"stream_name":"stdout","time":1826.818763852,"data":"GCN host, no LM - MLP host, no LM: dF1 -0.073 wins 2/10 p 0.020\n"}
+,{"stream_name":"stdout","time":1826.818767008,"data":"GCN + residual, no LM - GCN + residual self path: dF1 +0.002 wins 5/10 p 0.846\n"}
+,{"stream_name":"stderr","time":1831.519529756,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1831.519570462,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1832.017598549,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1832.017633064,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1833.116112351,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1834.741294262,"data":"[NbConvertApp] Writing 380031 bytes to __results__.html\n"}
+]
